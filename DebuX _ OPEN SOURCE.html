@@ -1,0 +1,5036 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        
+<title>DebuX | OPEN SOURCE</title>
+    
+        
+    <meta name="title" content="Debux Workshop - Best Fivem ESX &amp; QB Scripts">
+
+    <meta name="description" content="Debux Workshop - Best Fivem ESX &amp; QB Scripts">
+
+    
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/style.min.css" rel="stylesheet">
+    
+    <link rel="shortcut icon" href="https://dunb17ur4ymx4.cloudfront.net/webstore/favicons/c74b712a372abd46445cee8502e693799124e122.png">
+    
+    <meta name="description" content="Debux Workshop - Best Fivem ESX &amp; QB Scripts">
+
+    <meta property="og:image" content="https://r2.fivemanage.com/2P9FjNbfkvdwqJtyhr4v5/Cover v0.04.png">
+
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <!-- Tebex.js -->
+    <script async="" src="./DebuX _ OPEN SOURCE_files/fxlepb8eap"></script><script async="" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/clarity.js.Download"></script><script async="" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/fxlepb8eap"></script><script defer="" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/1.js.Download"></script>
+    
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/css2" rel="stylesheet">
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/css2(1)" rel="stylesheet">
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/css2(2)" rel="stylesheet">
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/css2(3)" rel="stylesheet">
+    <link rel="stylesheet" href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/all.css">
+    <link href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/aos.css" rel="stylesheet">
+    <script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/jquery.min.js.Download"></script>
+   <!-- Google tag (gtag.js) -->
+
+<!--Start of Tawk.to Script-->
+<!-- Google tag (gtag.js) -->
+<script async="" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-R2P18ZE920');
+</script>
+
+        <script type="text/javascript">
+
+
+        
+function Search() {
+    var input, filter, packages, packageNames, categories, i, j, txtValue, hasVisiblePackage;
+    input = document.getElementById("searchbar");
+    filter = input.value.toUpperCase();
+    categories = document.getElementsByClassName("category");
+
+    for (i = 0; i < categories.length; i++) {
+        packages = categories[i].getElementsByClassName("package");
+        hasVisiblePackage = false; // Bu kategori içinde görünür paket var mı?
+
+        for (j = 0; j < packages.length; j++) {
+            packageNames = packages[j].getElementsByClassName("name")[0];
+            txtValue = packageNames.textContent || packageNames.innerText;
+
+            if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                packages[j].style.display = "";
+                hasVisiblePackage = true; // En az bir paket görünür oldu
+            } else {
+                packages[j].style.display = "none";
+            }
+        }
+
+        // Eğer kategorinin içinde hiç görünür paket kalmadıysa, kategoriyi gizle
+        categories[i].style.display = hasVisiblePackage ? "" : "none";
+    }
+}
+
+        
+    </script>
+    <link rel="stylesheet" href="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/swiper-bundle.min.css">
+
+<script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/swiper-bundle.min.js.Download"></script>
+    
+    <style>@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --bg: #0b0909;
+  --main-bg: #0B0909;
+  --color: 131, 40, 255;
+  --main-color: rgba(var(--color));
+  --text: rgba(255, 255, 255, 1);
+  --border: rgba(255, 255, 255, 0.15);
+}
+
+body {
+  background: var(--bg);
+  margin-top: 0;
+}
+
+nav.navbar.navbar-default {
+  background: rgba(11, 9, 9, 1);
+  border-color: unset;
+  border: 1px solid rgba(11, 9, 9, 1);
+}
+
+.navbar-default .navbar-nav > li > a {
+  /* color: var(--text); */
+  color: #525252;
+  text-transform: uppercase;
+  font-family: "Bai Jamjuree";
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header {
+  margin: 0 !important;
+  height: 850px;
+  /* background: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/bg.webp) no-repeat center center fixed; */
+  /* background-size: cover; */
+  background: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/Group33.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position:center;
+}
+
+
+
+nav.navbar.navbar-default {
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+.navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:hover, .navbar-default .navbar-nav > .active > a:focus {
+  color: #ffff;
+  /* background-color: rgba(var(--color), 0.15)!important; */
+  /* border-bottom: 3px solid var(--main-color); */
+}
+
+.navbar-default .navbar-nav > li > a:hover, .navbar-default .navbar-nav > li > a:focus {
+  color: #ffffffa1;
+  text-decoration: transparent;
+}
+
+.navbar-brand {
+  float: left;
+  padding: 10px 15px;
+  font-size: 18px;
+  line-height: 20px;
+  height: unset;
+}
+
+.navbar .navbar-brand {
+  display: block !important;
+}
+
+a.navbar-brand.logo img {
+  height: 49px;
+  width: 130px;
+  animation: leftAnim 1s ease-in-out;
+}
+
+@media (min-width: 1200px) {
+  .container {
+      width: 1300px;
+  }
+}
+
+.header {
+  position: relative;
+  align-items: center;
+  display: flex
+;
+}
+
+/*.header::after {*/
+/*  content: "";*/
+/*  position: absolute;*/
+/*  right: 0;*/
+/*  background: url(https://i.imgur.com/DMLBnKb.png); https://i.pinimg.com/originals/9a/f4/79/9af479607effe3e225dc305000c9b8b7.jpg*/
+/*  background-size: 100% 100%;*/
+/*  width: 85px;*/
+/*  height: 49px;*/
+/*  top: -1px;*/
+/*}*/
+
+/*.header::before {*/
+/*  content: "";*/
+/*  position: absolute;*/
+/*  left: 0;*/
+/*  background: url(https://i.imgur.com/LEGCUIU.png);*/
+/*  background-size: 100% 100%;*/
+/*  width: 85px;*/
+/*  height: 49px;*/
+/*  top: -1px;*/
+/*}*/
+
+ul.nav-right {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0;
+  animation: rightAnim 1s ease-in-out;
+}
+
+ul.nav-right li a {
+  color: var(--text);
+  text-transform: uppercase;
+  font-family: "Bai Jamjuree";
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  position: relative;
+  display: block;
+  padding: 20px 15px;
+}
+
+ul.nav-right li {
+  position: relative;
+  display: block;
+}
+
+ul.nav-right li a:hover {
+  color: var(--main-color);
+  text-decoration: transparent;
+}
+
+.htext p {
+  font-family: "Inter";
+  font-size: 18.69px;
+  font-weight: 500;
+  line-height: 19.42px;
+  text-align: center;
+  color: var(--text);
+  margin: 0;
+  animation: openAnim1 1s ease-in-out;
+}
+
+@keyframes openAnim1 {
+0% {
+  opacity: 0;
+  transform: translateY(-100%);
+
+}
+
+100% {
+  opacity: 1;
+  transform: translateY(0);
+}
+}
+
+.htext t{
+    color: var(--main-color);
+ }
+
+.htext h1 {
+  color: #FFF;
+  text-align: center;
+  font-family: Inter;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 40px;
+  text-align: center;
+  text-transform: uppercase;
+  animation: openAnim1 1.2s ease-in-out;
+}
+
+.htext {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.module .payments li .info .ign {
+  font-family: "Bai Jamjuree";
+  font-size: 16.46px;
+  font-weight: 700;
+  line-height: 21.4px;
+  text-align: left;
+  color: var(--text);
+}
+
+.ppack {
+  font-family: "Bai Jamjuree";
+  font-size: 9.41px;
+  font-weight: 700;
+  line-height: 12.23px;
+  text-align: left;
+  color: var(--text);
+}
+
+.pdate {
+  font-family: "Bai Jamjuree";
+  font-size: 6.64px;
+  font-weight: 600;
+  line-height: 8.63px;
+  text-align: left;
+  color: var(--text);
+}
+
+.extra {
+  display: none !important;
+  font-family: "Bai Jamjuree";
+  font-size: 11.28px;
+  font-weight: 700;
+  line-height: 14.67px;
+  text-align: center;
+  color: var(--text);
+}
+
+.avatar img {
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+}
+
+.module .payments li .avatar {
+  width: 39px;
+  height: 39px;
+  float: left;
+  margin-right: 7px;
+  background: linear-gradient(225.88deg, #FFFFFF 4.62%, #FFFFFF 96.92%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.panel .panel-heading {
+  background-color: transparent;
+  font-weight: 600;
+}
+
+.module .payments {
+  margin: 0;
+  padding: 0;
+  /* background: rgba(0, 0, 0, 0.62); */
+}
+
+.payments-module .panel-body {
+  padding: 0;
+}
+
+.payments-module .panel.panel-default.module {
+  border: transparent;
+}
+
+.module .payments li {
+  list-style: none;
+  margin-bottom: 5px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid transparent;
+  position: relative;
+  background: var(--main-color);
+}
+
+.payments-module .panel.panel-default.module {
+  border: transparent;
+  background: transparent;
+}
+
+
+.pay-text h3 {
+  font-family: "Bai Jamjuree";
+  font-size: 18.43px;
+  font-weight: 600;
+  line-height: 23.96px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 0;
+}
+
+.pay-text span {
+  font-family: "Bai Jamjuree";
+  font-size: 10.93px;
+  font-weight: 600;
+  line-height: 14.21px;
+  text-align: center;
+  color: rgba(var(--color), 1);
+}
+
+.pay-head i {
+  font-size: 30px;
+  color: var(--text);
+}
+
+.pay-head {
+  display: none;
+  align-items: center;
+  padding: 15px 15px;
+  gap: 1em;
+  clip-path: polygon(calc(100% - 75px) 0, 100% 45px, 100% 100%, 15px 100%, 0 calc(100% - 0px), 0 0);
+  background: rgba(0, 0, 0, 0.62);
+  margin-top: 3em;
+}
+
+.payments li {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+}
+
+.module .payments li:last-child {
+  border-bottom: unset;
+  padding-bottom: 8px;
+  margin-bottom: unset;
+}
+
+.header .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+div#payments-module {
+  display: none;
+  float: right;
+  margin-left: auto;
+  margin-top: 0em;
+  margin-right: 0em;
+  width: 350px;
+
+}
+
+.payments-module {
+  animation: rightAnim 1s ease-in-out;
+}
+
+@keyframes rightAnim {
+0% {
+opacity: 0;
+transform: translateX(100%);
+}
+100% {
+opacity: 1;
+transform: translateX(0);
+}
+}
+
+.payments li::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  background: url(https://i.imgur.com/pR0E0EL.png);
+  background-size: 100% 100%;
+  width: 55px;
+  height: 80px;
+}
+
+.htext {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+/* .htext {
+  margin-top: 5em;
+} */
+
+.ftitle span {
+  color: var(--main-color);
+}
+
+.ftitle {
+  font-family: "Bai Jamjuree";
+  font-size: 56.03px;
+  font-weight: 700;
+  line-height: 72.84px;
+  text-align: center;
+  color: var(--text);
+}
+
+.fleft p {
+  font-family: Sora;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.73);
+}
+
+.follow li a {
+  font-family: "Bai Jamjuree";
+  font-size: 14.9px;
+  font-weight: 600;
+  line-height: 20.87px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  background: #161212;
+  border: 0.63px solid var(--border);
+}
+
+.follow img {
+  width: 50px;
+}
+.follow li a {
+  display: flex;
+  flex-direction: column;
+  color: rgb(255, 255, 255);
+  background: #161212;
+  border: 0.63px solid var(--border);
+  height: 158px;
+  width: 117px;
+  padding: 5px;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 0.6px;
+}
+.follow ul {
+  list-style: none;
+  display: flex;
+  padding-inline-start: 0;
+  gap: 10px;
+}
+.follow h4 {
+  font-family: "Bai Jamjuree";
+  font-size: 21.04px;
+  font-weight: 600;
+  line-height: 29.45px;
+  text-align: center;
+  color: var(--text);
+}
+
+li.inst a {
+  background: var(--main-color);
+  box-shadow: 0px 0px 97.47px 0px rgba(var(--color), 0.41);
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+.question {
+  font-family: "Bai Jamjuree";
+  font-size: 28.01px;
+  font-weight: 700;
+  line-height: 36.42px;
+  text-align: left;
+  color: var(--text);
+}
+
+.answercont {
+  font-family: Sora;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.73);
+}
+
+@media (min-width: 768px) {
+  .body .content {
+      float: left;
+      width: 100%;
+  }
+}
+
+.answercont {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.question::after {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.question::after {
+  content: "\f062";
+  font-size: 15px;
+  position: absolute;
+  right: 25px;
+  transition: 0.2s;
+  font-family: "Font Awesome 6 Free";
+  transform: rotate(135deg);
+}
+
+.faq {
+  display: flex;
+}
+
+.fpart {
+  /* border: 0.93px solid var(--border); */
+}
+
+.question.active::after {
+  transform: rotate(45deg);
+}
+
+.question.active {
+  background: #8053FF;
+}
+
+.question {
+  padding: 25.119px 21.353px 25.118px 25.118px;
+  display: flex;
+}
+
+.answer {
+  padding: 0 15px;
+}
+
+.qq:last-child {
+  border: none;
+}
+
+.qq:nth-child(1) {
+  margin-top: 0;
+}
+
+.qq {
+  background: #161212;
+  margin-top: 0.7em;
+}
+
+.head::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgb(0 0 0 / 69%);
+}
+
+.head {
+  height: 325px;
+  background: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/catbg.webp);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.pname {
+  font-family: "Bai Jamjuree";
+  font-size: 63.86px;
+  font-weight: 700;
+  line-height: 70.24px;
+  text-align: center;
+  color: rgb(255 255 255 / 95%);
+  z-index: 99;
+  position: relative;
+  text-shadow: 0px 0px 65.06px rgba(0, 0, 0, 1);
+}
+
+.category .packages-image .package .image img {
+  margin: 0 auto;
+  height: 200px;
+  padding: 10px 10px 0px;
+    border-radius: 12px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.panel.panel-default.cat {
+  background: transparent;
+  border: transparent;
+  box-shadow: unset;
+}
+
+.category .packages-image .package .info {
+  max-width: 100%;
+  margin: 15px auto 0 auto;
+}
+
+.category .packages-image .package .info .text {
+  width: 100%;
+  height: fit-content;
+  float: left;
+  padding-right: 0;
+  font-size: 12px;
+}
+
+.category .packages-image .package .info .text .name {
+  font-size: 19px;
+  font-weight: 600;
+  text-align: left;
+  color: #FFF;
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.package .price {
+  color: #8053FF;
+  font-family: Inter;
+  font-size: 20.03px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.category .packages-image .package .info .button {
+  float: right;
+  width: 100%;
+}
+
+.category .packages-image .package .info .button .btn:hover {
+  background: var(--main-color);
+  color: #fff;
+  border-color: var(--main-color);
+  transition: .35s;
+}
+
+.category .packages-image .package .info .button .btn {
+  font-family: "Bai Jamjuree";
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FFF;
+  transition: .35s;
+  border-radius: 3.534px;
+  background: #926CFF;
+  width: 95%;
+  margin-left: 2.5%;
+  margin-top: -1em;
+  padding: 8px 8px;
+  border: 0px solid transparent;
+  margin-top: 5px;
+}
+.category .packages-image .package {
+  position: relative;
+  min-height: 1px;
+  padding-left: 0;
+  padding-right: 0;
+  margin: 15px 15px;
+  /* border: 0.786px solid rgba(255, 255, 255, 0.19); */
+  background: #0B0B0B;
+}
+
+@media (min-width: 992px) {
+  .category .packages-image .package {
+      float: left;
+      width: 30.9%;
+  }
+}
+
+.category .packages-image .package .info .text {
+  padding: 23px 55px 23px 15px;
+}
+
+.llogin::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url(https://i.imgur.com/9JqUHa2.png);
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.75);
+}
+
+.llogin {
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.lleft {
+  position: relative;
+}
+
+.ltitle span {
+  color: var(--main-color);
+}
+
+.ltitle {
+  font-family: "Bai Jamjuree";
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 60px;
+  text-align: left;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.lleft p {
+  font-family: "Bai Jamjuree";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28.73px;
+  text-align: left;
+  color: rgba(223, 224, 228, 1);
+  max-width: 50%;
+}
+
+.username .btn {
+  background: var(--main-color);
+  border-radius: 0;
+  border-color: var(--main-color);
+  box-shadow: 0px 0px 147.78px 0px rgba(var(--color), 0.41);
+  font-family: "Bai Jamjuree";
+  font-size: 16.79px;
+  font-weight: 700;
+  line-height: 20.43px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.llogin .llright {
+  margin-left: auto;
+}
+
+.llogin .follow {
+  z-index: 99;
+  position: relative;
+}
+.llogin .container {
+  display: flex;
+  align-items: flex-end;
+}
+
+.llogin .follow li a {
+  background: rgba(11, 9, 9, 1);
+  color: rgba(102, 102, 102, 1);
+}
+
+.follow li a {
+  display: flex;
+  flex-direction: column;
+  border: 0.63px solid var(--border);
+  height: 135px;
+  width: 100px;
+  padding: 5px;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 0.6px;
+}
+
+li.dsc a {
+  background: var(--main-color) !important;
+  box-shadow: 0px 0px 97.47px 0px rgba(var(--color), 0.41);
+  color: #fff !important;
+}
+
+@media (max-width: 991px) {
+  .category .packages-image .package {
+  float: left;
+  width: 100%;
+  margin: 15px 0 !important;
+  }
+
+  .photos {
+    width: 100% !important;
+  }
+  
+  .category .packages-image .package .info .text .name {
+    color: #FFF;
+    font-family: Inter;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.package .price {
+  font-family: Montserrat;
+  font-size: 16.03px;
+  font-weight: 700;
+  text-align: left;
+  color: rgba(112, 112, 112, 1);
+}
+
+.category .packages-image .package .info .text {
+  padding: 10px 15px 25px 15px;
+}
+}
+
+.ck {
+  background: linear-gradient(90deg, var(--main-color) 0%, rgba(var(--color), .7) 100%);
+  border-radius: 5px;
+  box-shadow: 0px 3.55px 8.53px 0px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.ck i {
+  font-size: 2em;
+  color: #fff;
+}
+
+.ck-title {
+  font-family: "Bai Jamjuree";
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ck-txt {
+  font-family: "Bai Jamjuree";
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+tebex-checkout#tebex-checkout {
+  margin-left: auto;
+}
+
+tebex-checkout#tebex-checkout .btn {
+  background: rgba(11, 9, 9, 1);
+  box-shadow: 0px 0px 168.52px 0px rgba(var(--color), 0.41);
+  border-color: rgba(11, 9, 9, 1);
+  font-family: "Bai Jamjuree";
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.items {
+  border: 0.84px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  margin-top: 2em;
+  padding: 20px;
+}
+
+.i-title {
+  font-family: "Bai Jamjuree";
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.i-desc {
+  font-family: "Bai Jamjuree";
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.iitems {
+  font-family: "Bai Jamjuree";
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--main-color);
+}
+
+.ihead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1em;
+}
+
+.packages {
+  font-family: Rajdhani;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+  color: rgba(180, 180, 180, 1);
+}
+
+.ppname {width: 25%;}
+
+.options {
+  width: 20%;
+}
+
+.pbtns {
+  margin-left: auto;
+}
+
+.cpack {
+  display: flex;
+  margin: 5px 0;
+  background: rgba(26, 22, 22, 1);
+  align-items: center;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.cpack::before {
+  width: 4px;
+  height: 30px;
+  border-radius: 3px;
+  content: "";
+  position: absolute;
+  background: var(--main-color);
+  left: 0;
+  box-shadow: 0px 0px 25.5px 0px var(--main-color);
+}
+
+.pbtns i {
+  color: var(--main-color);
+}
+
+.coupons {
+  border: 0.84px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  margin-top: 2em;
+  padding: 20px;
+}
+
+.ck {
+  margin-top: 2em;
+}
+
+.redeem input {
+  background: transparent !important;
+  border: transparent;
+  font-family: "Bai Jamjuree";
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.83) !important;
+  height: 47px;
+}
+
+.redeem input::placeholder {
+   color: rgba(255, 255, 255, 0.83) !important;
+}
+
+.redeem .input-group {
+  background: rgba(217, 217, 217, 0.04);
+  padding: 15px 10px;
+  border-radius: 6px;
+}
+
+.redeem .btn {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  border-radius: 15px !important;
+  font-family: Rajdhani;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  text-transform: uppercase;
+  padding: 10px 30px;
+}
+
+.redeem {
+  margin-top: 2em;
+  margin-bottom: 3em;
+}
+
+.ppname {
+  margin-left: 1em;
+}
+
+.pprice {
+  margin-left: 3em;
+}
+
+.bsk-btn {
+  margin-left: auto;
+}
+
+.review {
+  border: 0.934px solid rgba(255, 255, 255, 0.15);
+  background: #161212;
+  padding: 15px;
+}
+
+.r-head img {
+  width: 70px;
+}
+
+.r-head i {
+  color: var(--main-color);
+  font-size: 2.5em;
+}
+
+.r-head {
+  display: flex;
+  justify-content: space-between;
+}
+
+.r-name {
+  font-family: "Bai Jamjuree";
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.faq-shadow {
+    position: absolute;
+    width: 362px;
+    height: 362px;
+    border-radius: 362px;
+    background: rgba(146, 108, 255, 0.17);
+    filter: blur(210.4499969482422px);
+}
+
+.r-subname {
+  font-family: Sora;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 20.92px;
+  letter-spacing: 1.3px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.r-desc {
+  font-family: "Bai Jamjuree";
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 26.15px;
+  text-align: left;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.swiper-container {
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  overflow: hidden;
+  list-style: none;
+  padding: 0;
+  z-index: 1;
+}
+
+.swiper-wrapper {
+  padding: 45px 0;
+}
+
+.r-main {
+  margin-top: 1em;
+  margin-bottom: 0.2em;
+}
+
+.r-desc {
+  padding-top: 0.5em;
+}
+
+.swiper-button-next:after, .swiper-rtl .swiper-button-prev:after {
+  content: '\f061';
+  font-family: "Font Awesome 6 Free";
+  font-weight: 600;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  position: absolute;
+  top: var(--swiper-navigation-top-offset, 50%);
+  width: 55px;
+  height: 55px;
+  margin-top: calc(0px -(var(--swiper-navigation-size) / 2));
+  z-index: 10;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: var(--main-color);
+}
+
+.swiper-button-prev:after, .swiper-rtl .swiper-button-next:after {
+  content: '\f060';
+  font-family: "Font Awesome 6 Free";
+  font-weight: 600;
+}
+
+.m-title {
+  font-family: "Bai Jamjuree";
+  font-size: 45px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+}
+
+.m-subtitle {
+  font-family: "Bai Jamjuree";
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 31.85px;
+  letter-spacing: 2.5px;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.reviews {
+  margin-top: 11em;
+  position: relative;
+}
+
+.swiper-button-next, .swiper-rtl .swiper-button-prev {
+  right: -5em;
+  left: auto;
+}
+
+.swiper-button-prev, .swiper-rtl .swiper-button-next {
+  left: -5em;
+  right: auto;
+}
+.featured {
+  margin-top: 5em;
+}
+
+.footer {
+  margin: 15px 0 25px 0;
+  padding-top: 20px;
+  border-top: unset;
+  font-family: Montserrat;
+  font-size: 14.83px;
+  font-weight: 400;
+  line-height: 22.25px;
+  text-align: left;
+  color: var(--text);
+}
+
+.question {
+  cursor: pointer;
+}
+
+div#featured-module {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 4em;
+}
+
+.featured-module .panel {
+  background: transparent;
+  position: relative;
+  min-height: 1px;
+  border: 0px solid var(--border);
+  /* box-shadow: 0px 3.21px 7.7px 0px rgba(0, 0, 0, 0.1); */
+}
+
+.featured-module .panel-body {
+  padding: 0;
+  background: #0B0B0B;
+}
+
+.module .featured-package .image img {
+  margin: 0 auto;
+  height: 200px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  padding: 10px 10px 0px;
+  width: 100%;
+}
+
+.module .featured-package .info {
+  max-width: 100%;
+  margin: 15px auto 0 auto;
+}
+
+.module .featured-package .info .text {
+  float: left;
+  width: 100%;
+  padding: 23px 55px 23px 15px;
+}
+
+.module .featured-package .info .text .name {
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+  margin: 0;
+  font-family: Rajdhani;
+  font-size: 25px;
+  font-weight: 600;
+  text-align: left;
+  color: #ffff;
+}
+
+.module .featured-package .info .text .price {
+  font-family: Montserrat;
+  font-size: 18.03px;
+  font-weight: 700;
+  text-align: left;
+  color: #926cff;
+}
+
+.module .featured-package .info .button {
+  float: right;
+  width: 100%;
+}
+
+.module .featured-package .info .button .btn {
+  font-family: "Bai Jamjuree";
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FFF;
+  transition: .35s;
+  border-radius: 3.534px;
+  background: #926CFF;
+  width: 95%;
+  margin-left: 2.5%;
+  margin-top: -1em;
+  padding: 8px 8px;
+  border: 0px solid transparent;
+  margin-top: 5px;
+}
+
+.module .featured-package .info .button .btn-danger, .package .btn-danger {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  color: var(--text);
+}
+
+.module .featured-package .info .button .btn:hover {
+  background: var(--main-color);
+  border-color: var(--main-color);
+  color: var(--text);
+}
+
+.faq {
+  margin-top: 10em;
+  margin-bottom: 2em;
+}
+
+@media (max-width: 991px) {
+  div#featured-module {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+}
+
+.question {
+  font-family: "Bai Jamjuree";
+  font-size: 17.01px;
+  font-weight: 700;
+  line-height: 25.42px;
+  text-align: left;
+  color: var(--text);
+}
+
+.answercont {
+  font-family: Sora;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20.8px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.73);
+}
+
+.ftitle {
+  font-family: "Bai Jamjuree";
+  font-size: 35.03px;
+  font-weight: 700;
+  line-height: 40.84px;
+  text-align: center;
+  color: var(--text);
+}
+
+.fleft p {
+  font-family: Sora;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 23.8px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.73);
+}
+
+.follow img {
+  width: 35px;
+}
+
+.follow li a {
+  font-family: "Bai Jamjuree";
+  font-size: 10.9px;
+  font-weight: 600;
+  line-height: 20.87px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  background: #161212;
+  border: 0.63px solid var(--border);
+}
+
+.follow li a {
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  width: 90px;
+  padding: 5px;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 0.6px;
+}
+
+.follow ul {
+  list-style: none;
+  display: flex;
+  padding-inline-start: 0;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.m-title {
+  font-family: "Bai Jamjuree";
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+}
+
+.m-subtitle {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 27.85px;
+  letter-spacing: 2.5px;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.swiper-button-next, .swiper-button-prev {
+  display: none;
+}
+
+div#payments-module {
+  display: none;
+}
+
+.header {
+  margin: 0 !important;
+  height: 400px;
+  margin: 0 !important;
+  height: 450px;
+  /* background: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/bg.webp) no-repeat center center fixed; */
+  /* background-size: cover; */
+  background: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/Group33.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* .htext {
+  margin-top: 5em;
+} */
+
+.htext h1 {
+  color: #FFF;
+  text-align: center;
+  font-family: Inter;
+  /* font-size: 40px; */
+  font-style: normal;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 35px;
+  text-align: center;
+  text-transform: uppercase;
+  animation: openAnim1 1.2s ease-in-out;
+}
+
+.htext p {
+  color: rgba(255, 255, 255, 0.57);
+  text-align: center;
+  font-family: Inter;
+  font-size: 15.69px;
+  font-weight: 600;
+  line-height: 18.42px;
+  text-align: center;
+  margin: 0;
+}
+
+.htext img {
+  height: 50px;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: #313030;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: var(--main-color);
+}
+
+.navbar-collapse {
+  position: absolute;
+  z-index: 9999;
+  right: 0;
+  left: 0;
+  background: #0b0909;
+}
+
+.navbar-default .navbar-collapse, .navbar-default .navbar-form {
+  border-color: #313030;
+}
+
+.navbar-default .navbar-toggle:hover, .navbar-default .navbar-toggle:focus {
+  background-color: #323131;
+}
+
+ul.nav-right {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0;
+  flex-direction: row;
+  align-items: center;
+  padding-inline-start: 0;
+}
+
+ul.nav.navbar-nav {
+  margin-bottom: 0;
+}
+
+ul.nav-right li a {
+  color: var(--text);
+  text-transform: uppercase;
+  font-family: "Bai Jamjuree";
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  position: relative;
+  display: block;
+  padding: 10px 15px;
+}
+
+.llogin .container {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+}
+
+.ltitle {
+  font-family: "Bai Jamjuree";
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 45px;
+  text-align: left;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.lleft p {
+  font-family: "Bai Jamjuree";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28.73px;
+  text-align: left;
+  color: rgba(223, 224, 228, 1);
+  max-width: 100%;
+}
+
+.llogin .llright {
+  margin-left: unset;
+  display: flex;
+  width: 100%;
+  margin-top: 5em;
+}
+}
+
+.vname {
+  font-family: "Bai Jamjuree";
+  font-size: 35.83px;
+  font-weight: 700;
+  line-height: 45.68px;
+  text-align: left;
+  color: var(--text);
+}
+
+.vdesc {
+  display: flow;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.vdesc {
+  font-family: "Bai Jamjuree";
+  font-size: 16.18px;
+  font-weight: 500;
+  line-height: 24.38px;
+  text-align: left;
+  color: rgba(223, 224, 228, 1);
+}
+
+.vleft img {
+  width: -webkit-fill-available;
+}
+
+.vpack {
+  display: flex;
+  gap: 2em;
+}
+
+.vleft {
+  width: 50%;
+}
+
+.vright {
+  width: 50%;
+  padding: 5.5% 15px;
+}
+
+.vdesc {
+  <!-- height: 200px; -->
+}
+
+.vdesc {
+  overflow: auto;
+}
+
+.vprice {
+  font-family: "Bai Jamjuree";
+  font-size: 25.17px;
+  font-weight: 700;
+  line-height: 43.12px;
+  text-align: left;
+  color: var(--main-color);
+}
+
+.vbtns .btn {
+  background: var(--main-color);
+  border: var(--main-color);
+  border-radius: 0;
+  font-family: "Bai Jamjuree";
+  font-size: 13.94px;
+  font-weight: 600;
+  line-height: 20.72px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  color: var(--text);
+}
+
+a.btn.yt {
+  background: rgba(32, 28, 28, 1);
+}
+
+a.btn.disc {
+  background: rgba(88, 101, 242, 1);
+}
+
+.vbottom {
+  margin-top: 1.25em;
+}
+
+.vbtns {
+  display: flex;
+  gap: 1em;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--main-color);
+  border-radius: 25px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgba(32, 28, 28, 1);
+}
+
+::-webkit-scrollbar-corner {
+  background-color: var(--main-color);
+}
+
+.vpack {
+  margin-top: 5em;
+}
+
+a, a:hover {
+  color: var(--main-color);
+}
+
+@media (min-width: 1200px) {
+  .navbar .container {
+      width: 1450px;
+  }
+}
+
+@media (max-width: 991px) {
+  .vpack {
+  margin-top: 5em;
+}
+
+.vleft {
+  width: 100%;
+}
+
+  .vright {
+      width: 100%;
+      margin-top:2vw;
+      padding: 0;
+  }
+
+  .package-footer-buttons a {
+      width: 100%;
+      margin-left: 0px;
+      margin-bottom: 0;
+  }
+  
+  .vpack {
+  display: flex;
+  gap: 2em;
+  flex-direction: column;
+}
+
+.pname {
+  font-family: "Bai Jamjuree";
+  font-size: 45.86px;
+}
+}
+
+.top-donator .ign {
+  font-family: "Bai Jamjuree";
+  font-size: 20.46px;
+  font-weight: 500;
+  line-height: 25.1px;
+  text-align: left;
+  color: rgba(187, 187, 187, 1);
+}
+
+.top-donator .amount {
+  font-family: "Bai Jamjuree";
+  font-size: 14.55px;
+  font-weight: 600;
+  line-height: 18.91px;
+  text-align: left;
+  color: rgba(216, 183, 95, 1);
+}
+
+.top-donator .avatar::before {
+  background: url(https://i.imgur.com/pk4ejOZ.png);
+  width: 35px;
+  height: 35px;
+  content: "";
+  position: absolute;
+  background-size: 35px 35px;
+}
+
+.top-donator .avatar img {
+  position: relative;
+  padding: 2px;
+}
+
+.top-donator {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.top-donator .avatar {
+  position: relative;
+}
+
+.top-donator .avatar::after {
+  content: "";
+  position: absolute;
+  background: url(https://i.imgur.com/mcDTN1Z.png);
+  width: 50px;
+  height: 45px;
+  background-size: cover;
+  bottom: -30px;
+  left: -15px;
+}
+
+ul.nav-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+ul.nav.navbar-nav {
+  margin-right: 3em;
+}
+
+.don {
+  margin-top: .5em;
+}
+
+@media (max-width: 1100px) {
+  .don {
+      display: none;
+  }
+  
+  ul.nav-right {
+  position: relative;
+}
+}
+
+@media (max-width: 991px) {
+  ul.nav.navbar-nav {
+  margin-right: 0;
+}
+}
+
+.category .packages-image .package .image img {
+  width: -webkit-fill-available;
+}
+
+@media only screen and (max-width: 768px) {
+  .package-footer-buttons {
+      width: fit-content;
+  }
+  .vbtns .btn {
+  background: var(--main-color);
+  border: var(--main-color);
+  border-radius: 0;
+  font-family: "Bai Jamjuree";
+  font-size: 14.94px;
+  font-weight: 600;
+  line-height: 20.72px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 10px 15px;
+  color: var(--text);
+  width: fit-content;
+}
+}
+
+.nav-right .dropdown-menu li a {
+  text-align: left!important;
+  font-size: 12px!important;
+  padding: 2px 15px!important;
+}
+
+.nav-right  .dropdown-menu {
+  background: #0b0909;
+}
+
+.nav-right .dropdown-menu li a:hover {
+  background: transparent;
+}
+
+li.language a {
+  text-decoration: none;
+}
+
+.nav-right li.language a.dropdown-item {
+  text-align: left;
+  padding: 5px 15px;
+}
+
+.nav-right li.language a.dropdown-item {
+  text-align: left;
+  padding: 5px 15px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.top-donator .info::before {
+  content: "";
+  position: absolute;
+  background: url(https://i.imgur.com/AsSEmvd.png);
+  width: 100%;
+  height: 100%;
+  background-size: 65px 65px;
+  right: -100%;
+  background-repeat: no-repeat;
+  top: -10px;
+}
+
+@media (max-width: 991px) {
+  .i-desc {
+  font-family: "Bai Jamjuree";
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.i-title {
+  font-family: "Bai Jamjuree";
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.redeem input {
+  background: transparent !important;
+  border: transparent;
+  font-family: "Bai Jamjuree";
+  font-size: 11.75px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.83) !important;
+  height: 47px;
+}
+
+.ck-title {
+  font-family: "Bai Jamjuree";
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ck-txt {
+  font-family: "Bai Jamjuree";
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.ck i {
+  font-size: 1.5em;
+  color: #fff;
+}
+
+tebex-checkout#tebex-checkout .btn {
+  background: rgba(11, 9, 9, 1);
+  box-shadow: 0px 0px 168.52px 0px rgba(var(--color), 0.41);
+  border-color: rgba(11, 9, 9, 1);
+  font-family: "Bai Jamjuree";
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 10px 10px;
+  border-radius: 8px;
+}
+}
+
+.nav-right a.toggle-tooltip {
+  cursor: pointer;
+}
+
+.ph-tt {
+  font-family: "Bai Jamjuree";
+  font-size: 45.77px;
+  font-weight: 700;
+  line-height: 55.85px;
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.ph-dsc {
+  font-family: "Bai Jamjuree";
+  font-size: 25.75px;
+  font-weight: 500;
+  line-height: 30.53px;
+  text-align: left;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.phead i {
+  color: #fff;
+  transform: rotate(45deg);
+  font-size: 2em;
+}
+
+.phead {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.ph-icon {
+  background: var(--main-color);
+  border: 1.03px solid var(--border);
+  padding: 20px;
+}
+
+.phead {
+  margin-bottom: 3em;
+  margin-top: 10em;
+}
+
+.sbar {
+  display: flex
+;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 3em;
+  position: relative;
+  width: 100%;
+  height: 1em;
+  /* margin-top: -3em; */
+  /* background: rgb(150 150 167); */
+  text-transform: uppercase;
+  overflow: hidden;
+  background: linear-gradient(90deg, #856FC2 0%, #6D50BE 100%);
+  /* background: linear-gradient(158deg, #000000 0%, #000000 99.95%); */
+  /* filter: blur(25px); */
+}
+
+.sbar span {
+  display: none;
+  position: relative;
+  width: -webkit-fill-available;
+  margin: 0;
+  white-space: nowrap;
+  animation: smove 5500ms linear infinite;
+  font-family: "Bai Jamjuree";
+  font-size: 45.22px;
+  font-weight: 700;
+  line-height: 66.58px;
+  text-align: left;
+  color: var(--text);
+}
+
+.sbar span t {
+  background: white;
+  color: var(--main-color);
+}
+
+@keyframes smove {
+  0% {
+      transform: translateX(0%)
+  }
+
+  100% {
+      transform: translateX(-100%)
+  }
+}
+
+@media (max-width: 991px) {
+  .sbar span {
+  position: relative;
+  width: -webkit-fill-available;
+  margin: 0;
+  white-space: nowrap;
+  animation: smove 5500ms linear infinite;
+  font-family: "Bai Jamjuree";
+  font-size: 21.22px;
+  font-weight: 700;
+  line-height: 45.58px;
+  text-align: left;
+  color: var(--text);
+}
+
+/* .sbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 3em;
+  position: relative;
+  width: 100%;
+  height: 3em;
+  background: rgb(150 150 167);
+  text-transform: uppercase;
+} */
+}
+
+.top-donator {
+  position: relative;
+}
+
+@media (min-width: 1400px) {
+  .header .container {
+      width: 100%;
+  }
+}
+
+.form-control[disabled], .form-control[readonly], fieldset[disabled] .form-control {
+  cursor: not-allowed;
+  background-color: #0b0909;
+  opacity: 1;
+  border-color: #0b0909;
+  font-family: "Bai Jamjuree";
+  font-size: 14.9px;
+  font-weight: 600;
+  line-height: 20.87px;
+  color: rgba(102, 102, 102, 1);
+  text-transform: uppercase;
+}
+
+a#login-with-discord {
+  background: var(--main-color) !important;
+  box-shadow: 0px 0px 97.47px 0px rgba(var(--color), 0.41);
+  color: #fff !important;
+  border-color: var(--main-color) !important;
+  border-radius: 0;
+      font-family: "Bai Jamjuree";
+  font-size: 14.9px;
+  font-weight: 600;
+  line-height: 20.87px;
+}
+
+.variables .buttons .btn {
+  background: var(--main-color) !important;
+  box-shadow: 0px 0px 97.47px 0px rgba(var(--color), 0.41);
+  color: #fff !important;
+  border-color: var(--main-color) !important;
+  border-radius: 0;
+  font-family: "Bai Jamjuree";
+  font-size: 14.9px;
+  font-weight: 600;
+  line-height: 20.87px;
+}
+
+.panel.panel-default.cms {
+  background: transparent;
+  margin-top: 2em;
+  font-family: Sora;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28.8px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.73);
+  border: transparent;
+  box-shadow: unset;
+}
+
+@media (max-width: 991px) {
+  .panel.panel-default.cms {
+      font-family: Sora;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 23.8px;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.73);
+  }
+}
+
+.faq {
+  gap: 3em;
+}
+
+.fleft {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.fright {
+  width: 100%;
+}
+
+.follow li a:hover {
+  background: linear-gradient(180deg, rgba(11, 9, 9, 0.00) 49.98%, rgba(106, 52, 255, 0.50) 99.83%);
+  color: #fff;
+  text-decoration: none;
+}
+
+.category .packages-row table .name {
+      font-family: Rajdhani;
+      font-size: 25px;
+      font-weight: 600;
+      text-align: left;
+      color: rgba(55, 55, 55, 1);
+  }
+
+  .category .packages-row table .price {
+      font-family: Montserrat;
+      font-size: 18.03px;
+      font-weight: 700;
+      text-align: left;
+      color: rgba(112, 112, 112, 1);
+  }
+  
+  .category .packages-row table .button .btn:hover {
+  background: var(--main-color);
+  color: #fff;
+  border-color: var(--main-color);
+  transition: .35s;
+}
+
+.category .packages-row table .button .btn {
+  background: rgba(112, 112, 112, 1);
+  border-color: rgba(112, 112, 112, 1);
+  border-radius: 0;
+  font-family: "Bai Jamjuree";
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(55, 55, 55, 1);
+  padding: 5px;
+  transition: .35s;
+}
+
+.table-striped > tbody > tr:nth-child(odd) > td, .table-striped > tbody > tr:nth-child(odd) > th {
+  background-color: transparent;
+}
+
+.category .packages-row table td {
+  vertical-align: middle;
+  padding: 15px 15px;
+}
+
+.category .packages-row table td {
+  vertical-align: middle;
+  padding: 15px 15px;
+  border-color: var(--border);
+}
+
+td.name {
+  border-left: 0.62px solid var(--border);
+  border-bottom: 0.62px solid var(--border);
+}
+
+td.price {
+  border-bottom: 0.62px solid var(--border);
+}
+
+td.button {
+ border-right: 0.62px solid var(--border); 
+ border-bottom: 0.62px solid var(--border);
+}
+
+@media (min-width: 1100px) {
+  div#payments-module {
+  height: 400px;
+}
+}
+
+.htext a {
+  font-family: "Bai Jamjuree";
+  font-size: 16.7px;
+  font-weight: 700;
+  line-height: 21.72px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--text);
+  background: var(--main-color);
+  padding: 20px 35px;
+  position: relative;
+  display: flex;
+  width: 190px;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.htext a::after {
+  content: "";
+  background: url(https://i.imgur.com/rw1nEsK.png);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  right: 0;
+}
+
+.htext a::before {
+  content: "";
+  background: url(https://i.imgur.com/NJK7ptD.png);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  left: 0;
+}
+
+@media (min-width: 1000px) and (max-width: 1400px) {
+  ul.nav.navbar-nav {
+  margin-right: 3em;
+  width: 100%;
+}
+}
+
+li.basket button {
+  color: var(--text);
+  text-transform: uppercase;
+  font-family: "Bai Jamjuree";
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  position: relative;
+  display: block;
+  padding: 20px 15px;
+  background: transparent !important;
+  border: transparent !important;
+  outline: none !important;
+  box-shadow: unset !important;
+}
+
+.cc-head {
+  background: var(--main-color);
+  font-family: "Bai Jamjuree";
+  font-size: 13.92px;
+  font-weight: 700;
+  line-height: 18.1px;
+  text-align: left;
+  color: rgba(255, 255, 255, 1);
+}
+
+.basket li.item {
+  display: flex !important;
+  border: 0.87px solid rgba(255, 255, 255, 0.05);
+  background: rgba(29, 24, 25, 1);
+  font-family: "Bai Jamjuree";
+  font-size: 13.92px;
+  font-weight: 700;
+  line-height: 18.1px;
+  text-align: left;
+  color: rgba(255, 255, 255, 1);
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: .5em;
+}
+
+.basket .dropdown-menu {
+  width: 400px;
+  background: rgba(20, 16, 17, 1);
+}
+
+.cc-head i {
+  transform: rotate(-45deg);
+}
+
+.cc-head {
+  background: var(--main-color);
+  font-family: "Bai Jamjuree";
+  font-size: 13.92px;
+  font-weight: 700;
+  line-height: 18.1px;
+  text-align: left;
+  color: rgba(255, 255, 255, 1);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cc-total {
+  border: 0.87px solid rgba(255, 255, 255, 0.05);
+  background: rgba(29, 24, 25, 1);
+  font-family: "Bai Jamjuree";
+  font-size: 13.92px;
+  font-weight: 700;
+  line-height: 18.1px;
+  text-align: left;
+  color: rgba(255, 255, 255, 1);
+  text-transform: uppercase;
+  padding: 10px;
+  margin-bottom: 1em;
+}
+
+.basket .total {
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Bai Jamjuree";
+  font-size: 15.27px;
+  font-weight: 700;
+  line-height: 19.85px;
+  text-align: left;
+  color: rgba(255, 255, 255, 1);
+}
+
+.basket .total b {
+  color: var(--main-color);
+}
+
+.basket {
+  text-transform: uppercase;
+}
+
+.basket .checkout .button a {
+  font-family: "Bai Jamjuree";
+  font-size: 13.85px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  background: var(--main-color) !important;
+  border-color: var(--main-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0;
+  margin: 10px;
+  height: 50px;
+  box-shadow: 0px 0px 108.93px 0px rgba(var(--color), 0.41);
+  color: rgba(255, 255, 255, 1) !important;
+}
+
+.i-btns .inf i {
+  transform: rotate(-45deg);
+}
+
+.i-btns {
+  display: flex;
+  align-items: center;
+}
+
+li.basket.open button {
+  color: var(--main-color) !important;
+}
+
+.navbar-default .navbar-nav > .open > a, .navbar-default .navbar-nav > .open > a:hover, .navbar-default .navbar-nav > .open > a:focus {
+  color: var(--main-color);
+  background-color: rgba(var(--color), 0.15) !important;
+  border-bottom: 3px solid var(--main-color);
+}
+
+.navbar-nav {
+animation: leftAnim 1s ease-in-out;
+}
+
+@keyframes leftAnim {
+0% {
+  opacity: 0;
+  transform: translateX(-50%);
+}
+100% {
+  opacity: 1;
+  transform: translateX(0);
+
+}
+}
+
+.navbar-nav ul.dropdown-menu a {
+  color: var(--text);
+  text-transform: uppercase;
+  font-family: "Bai Jamjuree";
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+  border-bottom: 3px solid transparent;
+  padding: 10px 10px;
+}
+
+.navbar-nav ul.dropdown-menu {
+  background: #0b0909;
+}
+
+.navbar-nav .dropdown-menu > li > a:hover, .navbar-nav .dropdown-menu > li > a:focus {
+  text-decoration: none;
+  color: var(--main-color) !important;
+  background-color: transparent;
+}
+
+li.basket button:hover {
+  color: var(--main-color);
+}
+
+.basket .btn-info[disabled] {
+  background: transparent !important;
+  border: transparent;
+  opacity: 1;
+}
+
+.qt {
+  position: absolute;
+  top: 13px;
+  background: var(--main-color);
+  font-size: 12px;
+  padding: 0 5px;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff !important;
+  left: 2px;
+}
+
+
+*:focus {
+  outline: none;
+}
+
+/* Form düzeni */
+.example {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* Filtreleme butonları */
+.cattegory-filter {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cattegory-filter-item {
+  padding: 10px 15px;
+  background: #333;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cattegory-filter-item:hover {
+  background: #555;
+}
+
+/* Arama çubuğu */
+form.example input[type="text"] {
+  padding: 10px;
+  font-size: 17px;
+  width: 50%;
+  border: 0.747px solid rgba(255, 255, 255, 0.15);
+  background: linear-gradient(90deg, rgba(20, 18, 18, 0.58) 0%, #141212 100%);
+  height: 45px;
+  color: #FFF;
+  font-family: "Bai Jamjuree";
+  font-size: 18.53px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* Style the submit button */
+form.example button {
+float: left;
+width: 20%;
+padding: 10px;
+background: var(--main-color);
+color: white;
+font-size: 17px;
+border: 1px solid #a1a1a1;
+border-left: none; /* Prevent double borders */
+cursor: pointer;
+}
+
+
+/* Clear floats */
+form.example::after {
+content: "";
+clear: both;
+display: table;
+}
+
+
+
+
+
+
+
+
+
+/* Modal Genel Stil */
+/* Modal Arkaplan */
+.zoom-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Resim */
+.zoomed-img {
+  max-width: 80vw;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Kapatma Butonu */
+.close-zoom {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 26px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.close-zoom:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Navigasyon Butonları */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sol ve Sağ Buton Konumlandırma */
+.nav-btn.left {
+  left: 5%;
+}
+
+.nav-btn.right {
+  right: 5%;
+}
+
+/* Hover Efekti (Yumuşak ve Hafif) */
+.nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Devre Dışı (En Başta veya Sonda) */
+.nav-btn.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+  .zoomed-img {
+      max-width: 90vw;
+      max-height: 70vh;
+  }
+  
+  .nav-btn {
+      font-size: 20px;
+      width: 40px;
+      height: 40px;
+  }
+  
+  .nav-btn.left {
+      left: 3%;
+  }
+  
+  .nav-btn.right {
+      right: 3%;
+  }
+  
+  .close-zoom {
+      font-size: 24px;
+      padding: 8px;
+  }
+}
+
+
+
+
+.freamworks {
+display:flex;
+margin-left:15px;
+}
+
+.qb-buton {
+display:flex;
+align-items:center;
+justify-content:center;
+font-family: "DM Sans";
+color:White;
+font-size:10px;
+width: 74.569px;
+height: 21.842px;
+font-weight: 900;
+flex-shrink: 0;
+border-radius: 1.56px;
+background: #FF6C6C;
+}
+
+.qbox-buton {
+display:flex;
+align-items:center;
+justify-content:center;
+font-family: "DM Sans";
+font-weight: 900;
+color:White;
+font-size:10px;
+width: 74.569px;
+height: 21.842px;
+margin-left:3px;
+flex-shrink: 0;
+border-radius: 1.56px;
+background: #C8A251;
+}
+
+.esxbuton {
+  display:flex;
+align-items:center;
+justify-content:center;
+font-family: "DM Sans";
+color:White;
+font-size:10px;
+width: 74.569px;
+height: 21.842px;
+font-weight: 900;
+flex-shrink: 0;
+margin-left:3px;
+border-radius: 1.56px;
+background: #C8C851;
+}
+
+.openSource, .Escrow{
+    position:absolute;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-family: "DM Sans";
+    width: 108.094px;
+    height: 25.222px;
+    margin-left: 3px;
+    flex-shrink: 0;
+    text-align: center;
+    font-weight:800;
+    right: 10px;
+    color: #FFF;
+    text-align: center;
+    font-size: 10.165px;
+    font-style: normal;
+    font-weight: 800;
+    border-radius: 1.802px;
+    border: 0.901px solid rgba(255, 255, 255, 0.26);
+    background: rgba(81, 200, 140, 0.00);
+    margin-top:-0.09vw;
+}
+
+
+
+
+.dd-anim-right {
+  transform: translateX(600%);  /* move it way off the screen to the right */
+  transition: transform 0.7s ease;
+}
+
+.dd-anim-right.show {
+  transform: translateX(0);
+  transition: transform 0.7s ease;
+}
+
+.dd-anim-left {
+  transform: translateX(-600%);  /* move it way off the screen to the right */
+  transition: transform 0.7s ease;
+}
+
+.dd-anim-left.show {
+  transform: translateX(0);
+  transition: transform 0.7s ease;
+}
+
+
+
+#snow {
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+pointer-events: none;
+z-index: 1000;
+}
+
+.m-head-shadow {
+  position: absolute;
+  width: 150px;
+  height: 250px;
+  margin-left: 45%;
+  border-radius: 362px;
+  background: rgba(217, 217, 217, 0.5);
+  filter: blur(210.4499969482422px);
+}
+
+.cupon-container {
+  position: fixed;
+  box-shadow: 0px 0px 20px 0px #000000ab;
+  border-radius: 19px;
+  background-image: url(https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/images/DX-discount.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 500px;
+  height: 210px;
+  padding: 1%;
+  z-index: 1000;
+  right: 2%;
+  bottom: 2%;
+}
+
+.htext h1 {
+  scale: 1.3;
+}
+
+.htext {
+  scale: 1.3;
+}
+
+ul.debux-mod-payments-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid !important;
+  gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 991px) {
+  form.example input[type="text"] {
+    width: 90%;
+  }
+
+  ul.debux-mod-payments-list {
+    display: flex !important;
+    flex-direction: column;
+}
+  .cupon-container {
+        width: 250px;
+        height: 110px;
+  }
+  .htext h1 {
+    scale: 1;
+  }
+  
+  .htext {
+    scale: 1;
+  }
+}
+
+.vleft {
+  position: relative;
+  display: inline-block;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 3em;
+    height: 3em;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 0, 0, 0.8);
+  color: white;
+  border: none;
+  padding: 20px 25px;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.3);
+}
+
+.play-btn:hover {
+  
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.6);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+
+
+.cupon-label {
+  font-family: "Montserrat";
+  font-weight: 700;
+  /*margin-top:0.2vw;*/
+  font-size: 1.6vw;
+  margin-left: 1vw;
+  color: white;
+}
+
+.cupon-dis {
+  font-family: "Montserrat";
+  font-weight: 300;
+  font-size: 0.85vw;
+  margin-left: 1vw;
+  width: 15vw;
+  color: rgba(255, 255, 255, 0.747);
+}
+
+.cupon-dis > t {
+  font-weight: 600;
+}
+
+.cupon-pp {
+    display:flex;
+   align-items: center;
+    justify-content:center;
+  height: 8vw;
+  width: 8vw;
+  background-color: rgba(22, 22, 22, 0.541);
+  margin-left: 17vw;
+    margin-top: -7.55vw;
+  border-radius:1vw;
+  border: 3px solid rgba(255, 255, 255, 0.603);
+}
+
+.cupon-main-pp {
+  background-image: url("https://r2.fivemanage.com/j7G65NGb9fDM4Ycuo7HUz/genellogo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+  height: 7vw;
+  width: 6.5vw;
+  margin-top:2.5vw;
+  z-index: 1;
+}
+
+.cupon-copy {
+  border: 2px dashed white;
+  font-family: "Montserrat";
+  font-weight: 700;
+  color: white;
+  width: 6vw;
+  text-align: center;
+  margin-left: 17.1vw;
+  margin-top: 0.4vw;
+  font-size: 1vw;
+}
+
+.debux-home-payments p {
+      font-family: "Chakra Petch";
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 33px;
+      text-align: left;
+      color: #FFFFFF87;
+  }
+  .debux-home-payments {
+      margin: 7rem 0;
+  }
+  .debux-payments-left {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+  }
+  .debux-payments-left .avatar img {
+      height: 54px;
+      width: 54px;
+      /* border-radius: 50px; */
+  }
+  .debux-payments-right {
+      margin-left: auto;
+  }
+  .debux-payments-right .extra {
+      border: 1px solid #FFFFFF21;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 10px;
+      border-radius: 50px;
+      font-family: "Chakra Petch";
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 24px;
+      color: #FFFFFFCC;
+  }
+  .debux-payments-left .ign span {
+      font-family: "Chakra Petch";
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 27px;
+      text-align: left;
+      margin-bottom: 5px;
+      color: white;
+  }
+  .debux-payments-left .info .ign p {
+      font-family: "Chakra Petch";
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 21px;
+      text-align: left;
+      color: #FFFFFF69;
+  }
+  div#debux-payments {
+      margin-top: 2rem;
+  }
+
+ul.debux-mod-payments-list li {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 3.458px;
+    background: #141111;
+    border: 0.861px solid rgba(255, 255, 255, 0.15);
+}
+
+.recentPaymentArea {
+  margin-top: 2em;
+  margin-bottom: 5em;
+}
+
+.sidebararea {
+  margin-top: 2em;
+}
+
+.photos {
+    width: 50%;
+    height: 120px;
+    /* background: #151515; */
+    /* position: absolute; */
+    /* bottom: 0; */
+    /* left: 0; */
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+/* Kaydırma çubuğunu özelleştir */
+.photos::-webkit-scrollbar {
+    height: 6px;
+}
+.photos::-webkit-scrollbar-track {
+    background: transparent;
+}
+.photos::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+/* Resimlerin boyutunu sabitle */
+.photos img {
+    width: 160px; /* Sabit genişlik */
+    height: 90px; /* Sabit yükseklik */
+    object-fit: cover; /* Görüntüyü kırpmadan sığdır */
+    border-radius: 12px; /* Yuvarlak köşe efekti */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Hafif gölge */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover efekti */
+.photos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+}
+
+
+.discount-bar {
+  display: flex;
+  animation: BottomSide 0.45s ease-in-out;
+  /*position:absolute;*/
+  top: 0;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4vh;
+  width: 100%;
+  height: 2.5em;
+  background: linear-gradient(90deg, #5a1cd2f0 0%, #200657 100%);
+  overflow: hidden;
+}
+
+.discount-bar p {
+  font-size: 1.1em;
+  font-weight: 800;
+  margin: 0;
+  white-space: nowrap;
+  color: white;
+  font-family: "Bai Jamjuree";
+  animation: BottomSide 30000ms linear infinite;
+}
+
+.discount-bar strong {
+  color: #5a1cd2f0;
+  background-color: white;
+  padding: 2px;
+}
+
+@keyframes BottomSide {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+#waiting-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#waiting-overlay img {
+    width: auto;
+    height: 50px;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+/*.bulk-purchase {*/
+/*    position: fixed;*/
+/*    bottom: 20px;*/
+/*    right: 20px;*/
+/*    background: #0B0909;*/
+/*    color: #e8e6e3;*/
+/*    padding: 20px;*/
+/*    border-radius: 12px;*/
+/*    text-align: center;*/
+/*    max-width: 320px;*/
+/*    font-family: 'Inter', sans-serif;*/
+/*    z-index: 1000;*/
+/*    border: 1px solid #8b35ff;*/
+/*}*/
+/*.bulk-purchase h2 {*/
+/*    color: #8b35ff;*/
+/*    font-size: 22px;*/
+/*    margin-bottom: 10px;*/
+/*}*/
+.bulk-purchase p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+.button {
+    display: inline-block;
+    background: #8b35ff;
+    color: #e8e6e3;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.3s ease;
+}
+.button:hover {
+    background: #a35bff;
+}
+.button i {
+    margin-right: 6px;
+}
+@media (max-width: 480px) {
+    .bulk-purchase {
+        bottom: 10px;
+        right: 10px;
+        max-width: 90%;
+        padding: 15px;
+    }
+    .bulk-purchase h2 {
+        font-size: 18px;
+    }
+    .bulk-purchase p {
+        font-size: 13px;
+    }
+    .button {
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+}
+
+
+.bulk-purchase {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0B0909;
+    color: #e8e6e3;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 320px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    font-family: 'Inter', sans-serif;
+}
+.bulk-purchase h2 {
+    color: #8b35ff;
+    font-size: 20px;
+    font-weight:800;
+    margin-bottom: 10px;
+/*}*/
+/*.bulk-purchase p {*/
+/*    font-size: 14px;*/
+/*    margin-bottom: 15px;*/
+/*}*/
+/*.button {*/
+/*    display: inline-block;*/
+/*    background: #8b35ff;*/
+/*    color: #e8e6e3;*/
+/*    padding: 8px 16px;*/
+/*    text-decoration: none;*/
+/*    border-radius: 5px;*/
+/*    font-weight: bold;*/
+/*    transition: background 0.3s;*/
+/*    font-size: 14px;*/
+/*    font-family: 'Inter', sans-serif;*/
+/*}*/
+/*.button:hover {*/
+/*    background: #7a2de5;*/
+/*}*/
+/*@media (max-width: 480px) {*/
+/*    .bulk-purchase {*/
+/*        bottom: 10px;*/
+/*        right: 10px;*/
+/*        max-width: 90%;*/
+/*        padding: 15px;*/
+/*    }*/
+/*    .bulk-purchase h2 {*/
+/*        font-size: 18px;*/
+/*    }*/
+/*    .bulk-purchase p {*/
+/*        font-size: 13px;*/
+/*    }*/
+/*    .button {*/
+/*        font-size: 13px;*/
+/*        padding: 6px 12px;*/
+/*    }*/
+/*}*/</style>
+
+  <script type="text/javascript">
+   (function(c,l,a,r,i,t,y){
+       c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+       t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+   })(window, document, "clarity", "script", "fxlepb8eap");
+</script>
+</head>
+
+  <body data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0" style="">
+      
+                    
+            <a class="discount-bar" onclick="CopyButton()">
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+<p>%10 DISCOUNT <strong>WELCOME</strong> %10 DISCOUNT</p>
+
+
+
+
+</a>
+
+            <div id="waiting-overlay" style="display: none;">
+        <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/logonew.webp" style="width: auto; height: 50px;">
+</div>
+            
+      
+                                                                                                                                              
+      
+      <nav class="navbar navbar-default" role="navigation">
+        <div class="container-fluid container">
+            <div class="shadow-header"></div>
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+                <a class="navbar-brand logo" href="https://debux.tebex.io/">
+                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/logonew.webp" style="width: auto; height: 50px; margin-right:25px; border-radius: 5px;">
+                </a>
+          </div>
+
+          <div class="collapse navbar-collapse">
+            <ul class="nav navbar-nav">
+                <li class=""><a href="https://debux.tebex.io/">Home</a></li>
+                                                      <li class="active"><a href="https://debux.tebex.io/category/source">OPEN SOURCE</a></li>
+                                                                        <li class=""><a href="https://debux.tebex.io/category/escrow">ESCROW</a></li>
+                                                                  
+            </ul>
+            
+            <div class="don">
+                <div id="donator-module"></div>
+            </div>
+            
+            <ul class="nav-right">
+                <li style="display: none;" class="language">
+                <div class="dropdown">
+                <a href="https://debux.tebex.io/category/source#" class="dropdown-toggle" data-toggle="dropdown"><span class="fa fa-globe"></span> Language</a>
+                <ul class="dropdown-menu">
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=af_ZA"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/0f3975aa9b8eab9a93dc8b3c295f81b21cc9e30f.png" alt="af_ZA"> Afrikaans </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=ca_ES"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4b0c9f6dc3e045783c77de3bb2a8b191db13f35c.png" alt="ca_ES"> Catalan </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=cs_CZ"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/23661f890e781c5e38c1976b1e554dff36925265.png" alt="cs_CZ"> Czech </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=da_DK"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/8bf6ba9be52febd8c955e3bad4a40825697ed36f.png" alt="da_DK"> Danish </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=de_DE"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f72ae3680a7672f68949c7f060437e3693d09e07.png" alt="de_DE"> German </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=el_GR"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/deff010ee5bce7975e7cbf401f42ae5a2bca9f55.png" alt="el_GR"> Greek </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=en_GB"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f01fe84fb86b729e3ca1ea3e45c8fb6b7656eece.png" alt="en_GB"> English (UK) </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=en_US"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/fb5ae461f01312dded71aca362b145f48d1f1329.png" alt="en_US"> English (US) </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=es_ES"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/70f3b86058b1ee9d443363bf8d2c548eea406dd5.png" alt="es_ES"> Spanish </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=fi_FI"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/b9f5a6751b86398b5c41f20bef879f84ed56b965.png" alt="fi_FI"> Finnish </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=fr_FR"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f7b1327174e4dccab3910c963c23f2cc27ae1452.png" alt="fr_FR"> French </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=hr_HR"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/023a896cffab6ac20bee790cf9c2b36927196764.png" alt="hr_HR"> Croatian </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=hu_HU"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/91d4ce3948ea9571f50450200b95c5223b1199a8.png" alt="hu_HU"> Hungarian </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=it_IT"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f2aff8bb32fd56389206520261dfbb09021570fa.png" alt="it_IT"> Italian </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=ja_JP"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/46cf2b625a5d0c1743f0d461f09732b5a8c86da6.png" alt="ja_JP"> Japanese </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=ko_KR"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/bf8118d9c3950baedfc4500204a7e0e2465d7386.png" alt="ko_KR"> Korean </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=lv_LV"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/a879679c7d5477a2a16c62cde7e43d2fccd7bdc4.png" alt="lv_LV"> Latvian </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=ms_MY"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/73e93a87469f6ba70ae83ce295ffc5f81934d27e.png" alt="ms_MY"> Malay </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=nl_NL"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/90bc8035bd10052060fd2bf42683374d7f44fe8b.png" alt="nl_NL"> Dutch </a>
+                                        <a class="dropdown-item" href="https://debux.tebex.io/category/source?locale=no_NO"><img class="mr-1" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/11aeae9c35640069a5baec68426d547ad658e3aa.png" alt="no_NO"> Norwegian </a>
+                                  </ul>
+              </div>
+          </li>
+          <li class="basket">
+                                  <a href="https://debux.tebex.io/category/source#" class="btn btn-info" disabled="disabled"><i class="icon-shopping-cart icon-white"></i> 
+                  <i class="fa-solid fa-cart-shopping"></i> Cart
+                  </a>
+                            </li>
+         
+                  <li><a href="https://debux.tebex.io/login"><i class="fa-solid fa-user"></i> Login</a></li>
+                            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="header">
+          
+          <div class="container">
+              <div class="htext">
+                  <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/logonew.webp" style="width: auto; height: 50px;">
+                  <h1>best fivem scripts<br>
+				<t>Debux <t1>Workshop</t1></t></h1>
+				<p>
+					Boost your FiveM server with top-tier ESX, QBCore, QBOX and standalone scripts from our exclusive Tebex store. Designed for performance and immersion, our FiveM scripts enhance gameplay and elevate your roleplay experience. Discover premium ESX Scripts, QB Scripts, QBOX Scripts, and more to take your server to the next level. Perfect for optimizing performance and delivering seamless roleplay. Visit our store today!</p>
+				              </div>
+          </div>
+      </div>
+      <div class="sbar">
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          <span>%10 dıscount wın <t>WELCOME</t></span>
+          
+          
+<span>%30 dıscount <t>MAY30</t></span>
+          
+                                                                                                </div>
+
+    <div class="">
+        
+      <div class="notification">
+          
+      </div>
+
+      <div class="head">
+    <div class="pname">OPEN SOURCE</div>
+</div>
+<div class="container">
+    <div class="body">
+        <div class="content">
+            <div class="panel panel-default cat">
+                <div class="panel-body">
+                                                  <form class="example">
+<input id="searchbar" type="text" oninput="Search()" onkeydown="PreventEnter(event)" placeholder="Search by Script Name..." name="search">
+
+                                
+</form>
+                        <div class="category">
+
+
+                                                        
+                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    						    <div class="packages-image">
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6836785">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/08cf4f7f9d378ad5729ff69bd84e34377e14b3f7.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Evidence Script</div>
+                                                <div class="price">
+                                                            												        												23.80 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6836785" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6811249">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/407af6a5b48306e3fbdee3c889fd90ee390ec5ea.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">TuneX Script</div>
+                                                <div class="price">
+                                                            												        												17.85 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6811249" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6759529">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/84a4f6749cef644d7c95fc4a2345db85a8892982.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Metadata ID Card</div>
+                                                <div class="price">
+                                                            												        												23.79 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6759529" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6717165">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4f9dca480979c62e0366c39a0b00df5bad9f8c7a.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Rocket Ball</div>
+                                                <div class="price">
+                                                            												        												53.55 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6717165" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6869294">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/8a84359ebdd8a4ea1b63dc0576227a209ef6c77a.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Shop Robbery</div>
+                                                <div class="price">
+                                                            												        												17.85 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6869294" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6652570">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/e20a01cad9493baf9f30e4030124e7c87389b892.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">ATM Robbery</div>
+                                                <div class="price">
+                                                            												        												28.56 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6652570" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6678650">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/79942135c3ab2fc78d32e8cbf03618b3d1d21026.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Vehicleshop V2</div>
+                                                <div class="price">
+                                                            												        												32.73 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6678650" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6739103">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/40bd41e2f285443147670281f3faeab3acd70dc1.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Goal Machine (Goal Keeper)</div>
+                                                <div class="price">
+                                                            												        												23.79 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6739103" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6640536">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/5688808c01e32decd7d468b2f2f165641e090ac8.gif" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Basketball Machine</div>
+                                                <div class="price">
+                                                            												        												32.73 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6640536" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6640693">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/fbc41ca8bfc969b33288c13d45794a58353ddceb.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Multicharacter</div>
+                                                <div class="price">
+                                                            												        												53.55 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6640693" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6640694">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/10b10f20ed78c8aab83ac2db6848d79e45bfb912.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Spawn Selector</div>
+                                                <div class="price">
+                                                            												        												21.42 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6640694" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6597996">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/807b63aec059be9e71caaed4aebcc12181746bbc.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Fuel System V3</div>
+                                                <div class="price">
+                                                            												        												23.80 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6597996" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6547313">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4f4f3c7ca84d40759e8d93b3e42e14ef1b003351.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Rc Car</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6547313" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6521972">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/af2251c0232bd537bf4a0058bb23ee33859372bc.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">CHAT SCRIPT</div>
+                                                <div class="price">
+                                                            												        												23.80 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6521972" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6477205">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/8026cc65ff38644e5da73ac90e533ecf3d70a0b0.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">ADVANCED GPS</div>
+                                                <div class="price">
+                                                            												        												28.56 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6477205" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6466882">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/eb0919b8e7922e7a3f177458a6e8f93bd37af1c4.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Radial Menu</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6466882" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6430344">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f44ea002d5cd49df56d56f8c59969a328c7ae6e8.gif" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Hide and Seek (Prop Hunt!)</div>
+                                                <div class="price">
+                                                            												        												53.55 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6430344" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6295107">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/95ffba9a3b643ef0570f0a41046583f77e42de14.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">FPS MENU V2</div>
+                                                <div class="price">
+                                                            												        												17.85 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6295107" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6236257">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/bc3259552bfed32a9c9592012c7d44c97e793d62.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">ILLEGAL CASINO</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6236257" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6191795">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/f64edfa5b2410726c4b6a26b6af2e009ef032574.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">GOKART SYSTEM</div>
+                                                <div class="price">
+                                                            												        												23.80 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6191795" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6151807">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/da519f735559a175a29d2f726bdb1f09a295994b.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">BANKING SYSTEM V2</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6151807" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6111903">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4c8f6b57195d7d60b9a906f939bd6ccf0ebd93fc.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">LOADING SCREEN V2</div>
+                                                <div class="price">
+                                                            												        												14.88 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6111903" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6091842">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/eaa5a53dd5e43f9fff0b5281af0a07c6125138bd.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">CREW FAMILY SYSTEM</div>
+                                                <div class="price">
+                                                            												        												42.84 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6091842" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5575149">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/801b6be072d6c72e48c4731a90352f48a808eabf.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">TUNER TABLET</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5575149" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6007252">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/8b0154c2bbafcde703433f31f02b4cc774da64d8.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Tutorial Script</div>
+                                                <div class="price">
+                                                            												        												11.90 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6007252" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5981107">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/43379bab95958bbd7c84bc0f3ccfdefd4d5098e8.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Weed System</div>
+                                                <div class="price">
+                                                            												        												38.68 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5981107" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5979462">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/634bf1898b76dacaf2ce83a691d9ded5326a3b2f.jpg" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Black Market</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5979462" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5951388">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/78f75fb72ba3586cfe671e3bcacaf89d372bdfea.jpg" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Arcade Cafe</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5951388" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5893160">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/53aaf210a31db4038f63e734b08767867a3d850f.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Battlepass Script</div>
+                                                <div class="price">
+                                                            												        												35.70 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5893160" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5875746">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/ad9bec293f2b1b28a83240c3f812f26466faffba.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Boombox Script</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5875746" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5840000">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4a401e4ad50cc8482163b374a7361caf80ddd134.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Mechanic Script</div>
+                                                <div class="price">
+                                                            												        												47.60 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5840000" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5799375">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/219dae5cf18c5d9e3e8d3a271758c0ff20773986.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Realistic Hacker Menu</div>
+                                                <div class="price">
+                                                            												        												47.60 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5799375" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5760731">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/dac3e2bf1c3fd3e1c9d20f496d00f3224350c59d.jpg" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">24/7 Shop V2</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5760731" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5739285">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/081066ceecb24c2145e72e0678866155b4020617.jpg" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">PAINTBALL ARENA</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5739285" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5646011">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/d456fcbf4cd74c8b3a16a435b6b984d09a7ffdc9.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">References System (X Style)</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5646011" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/6305183">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/e8894af33076f6c23685c18efe3d0096792bf562.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Reference System (O Style)</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/6305183" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5554036">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/5febfef60938bd4687ba72f54b1bfc971b9503ef.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">FPS MENU</div>
+                                                <div class="price">
+                                                            												        												23.80 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5554036" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5536756">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/978abd4653ca8c425b620f3a8f3345ef9c1a5b9d.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">HUD V1</div>
+                                                <div class="price">
+                                                            												        												41.65 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5536756" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5448327">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/925b81303ec2ff7f1589d8feeed06a5cd571d937.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Loading Screen (MiniGame)</div>
+                                                <div class="price">
+                                                            												        												11.90 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5448327" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5427801">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/8c74dfbc3077af2fb6304302a2c509228e2f96a9.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Item Sell Shop (PawnShop)</div>
+                                                <div class="price">
+                                                            												        												35.70 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5427801" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5413777">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/292759b3bd7b3e3509a777d451568ecfc37c5114.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">VehicleShop V1</div>
+                                                <div class="price">
+                                                            												        												35.70 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5413777" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5401131">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/0e3c2168432193d985ca8dd52c441147e2febc46.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">APARTMENT SYSTEM</div>
+                                                <div class="price">
+                                                            												        												47.60 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5401131" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5342218">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/fff7ac836f536720034157e30736fec633874059.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Announce Menu Rework</div>
+                                                <div class="price">
+                                                            												        												29.75 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5342218" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5332709">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/d25631c8d495edd9af305d62a34b903f70df1fdd.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Boss Menu &amp; Gang Menu</div>
+                                                <div class="price">
+                                                            												        												47.60 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5332709" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        							    <div class="package">
+                                            <div class="image">
+                                                <a href="https://debux.tebex.io/package/5317996">
+                                                    <img src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/4ad12a84e419d291b3a44dbcf03161b3de54b59f.png" class="toggle-tooltip img-rounded" title="" data-original-title="Click for more details">
+                                                </a>
+                                            </div>
+                                            <div class="info">
+                                              <div class="text">
+                                                <div class="name">Pet Shop and Pet Script</div>
+                                                <div class="price">
+                                                            												        												47.60 <small>EUR</small>
+        											        										</div>
+                                              </div>
+                                              <div class="button">
+                                                        											<a href="https://debux.tebex.io/package/5317996" class="btn btn-sm btn-info btn-block">Add to Cart</a>
+        										                                              </div>
+                                            </div>
+                                        </div>
+        							        						</div>
+
+                                                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+
+/* Kategori başlıkları için stil */
+/* Kategori Divi Düzenlemesi */
+.category {
+    width: 100%;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    color: #fff;
+    text-align:center;
+    font-size: 17px;
+    width: 100%;
+    color: #FFF;
+    font-family: "Bai Jamjuree";
+    font-size: 18.53px;
+    font-style: normal;
+    font-weight: 600;
+}
+
+
+/* Paketler için grid düzeni */
+.category .packages-image {
+    display: flex;
+    flex-wrap: wrap;
+    /*gap: 20px;*/
+}
+
+    .header, .sbar {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+</style>
+      
+      <script type="text/javascript">
+     $('.featured-module').appendTo('.featured #featured-module')
+     $('.payments-module').appendTo('.header #payments-module')
+     $('.donator-module').appendTo('.don #donator-module')
+</script>
+ 
+
+      <div class="footer">
+          <div class="container">
+              © Copyright 2025 <b>Debux</b> | We do not have affiliation with any real world brands.
+          </div>
+      </div>
+    
+    </div>
+    
+
+<div id="imageZoomModal" class="zoom-modal">
+  <span class="close-zoom">×</span>
+  <img id="zoomedImage" class="zoomed-img">
+  <button id="prevImage" class="nav-btn left">&lt;</button>
+  <button id="nextImage" class="nav-btn right">&gt;</button>
+</div>
+
+
+
+    
+    <div class="modal" id="popup-modal" tabindex="-1" role="dialog"></div>
+    
+        
+    <script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/jquery.min(1).js.Download"></script>  
+    <script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/bootstrap.min.js.Download"></script>
+    <script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/skin.min.js.Download"></script>
+    <script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/site.js.Download"></script>
+
+
+<script type="text/javascript">
+
+//     document.addEventListener('DOMContentLoaded', function(){
+//     var script = document.createElement('script');
+//     script.src = 'https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js';
+//     script.onload = function(){
+        
+//         particlesJS("snow", {
+//             "particles": {
+//                 "number": {
+//                     "value": 100,
+//                     "density": {
+//                         "enable": true,
+//                         "value_area": 800
+//                     }
+//                 },
+//                 "color": {
+//                     "value": "#ffffff"
+//                 },
+//                 "opacity": {
+//                     "value": 0.7,
+//                     "random": false,
+//                     "anim": {
+//                         "enable": false
+//                     }
+//                 },
+//                 "size": {
+//                     "value": 4,
+//                     "random": true,
+//                     "anim": {
+//                         "enable": false
+//                     }
+//                 },
+//                 "line_linked": {
+//                     "enable": false
+//                 },
+//                 "move": {
+//                     "enable": true,
+//                     "speed": 1,
+//                     "direction": "bottom",
+//                     "random": true,
+//                     "straight": false,
+//                     "out_mode": "out",
+//                     "bounce": false,
+//                     "attract": {
+//                         "enable": true,
+//                         "rotateX": 300,
+//                         "rotateY": 1200
+//                     }
+//                 }
+//             },
+//             "interactivity": {
+//                 "events": {
+//                     "onhover": {
+//                         "enable": false
+//                     },
+//                     "onclick": {
+//                         "enable": false
+//                     },
+//                     "resize": false
+//                 }
+//             },
+//             "retina_detect": true
+//         });
+//     }
+//     document.head.append(script);
+// });
+    
+        document.addEventListener('DOMContentLoaded', function() {
+    const cartButton = document.querySelector('.basket .btn-primary');
+    if (cartButton) {
+        cartButton.addEventListener('click', function(event) {
+            if (window.innerWidth <= 768) {
+                event.preventDefault(); 
+                window.location.href = '/checkout/basket'; 
+            }
+        });
+    }
+});
+
+    $(document).ready(function() {
+
+// const vdesc = document.querySelector('.photos');
+
+// if (vdesc) {
+//     vdesc.addEventListener('click', function(event) {
+//         if (event.target.tagName === 'IMG') {
+//             // Eğer tıklanan öğe bir <img> ise
+//             const modal = document.getElementById('imageZoomModal');
+//             const modalImg = document.getElementById('zoomedImage');
+            
+//             if (modal && modalImg) {
+//                 modal.style.display = 'block';
+//                 modalImg.src = event.target.src;
+//             }
+//         }
+//     });
+// }
+
+
+// // Modal'ı kapatma fonksiyonu (Örneğin, modal'a tıklanınca kapanması)
+// const modal = document.getElementById('imageZoomModal');
+// if (modal) {
+//     modal.addEventListener('click', () => {
+//         modal.style.display = 'none'; // Modal'ı kapatıyoruz
+//     });
+// }
+
+// // Modal'ı kapatma için '×' butonuna tıklama olayı
+// const closeBtn = document.querySelector('.close-zoom');
+// if (closeBtn) {
+//     closeBtn.addEventListener('click', () => {
+//         modal.style.display = 'none'; // Modal'ı kapatıyoruz
+//     });
+// }
+
+const vdesc = document.querySelector('.photos');
+const modal = document.getElementById('imageZoomModal');
+const modalImg = document.getElementById('zoomedImage');
+const closeBtn = document.querySelector('.close-zoom');
+const prevBtn = document.getElementById('prevImage');
+const nextBtn = document.getElementById('nextImage');
+
+let images = []; // Tüm resimleri tutacak dizi
+let currentIndex = 0; // Açık olan resmin index'i
+
+// Modal'ı açma işlevi
+if (vdesc && modal && modalImg) {
+    vdesc.addEventListener('click', function(event) {
+        const img = event.target.closest('img');
+        if (img) {
+            images = Array.from(vdesc.querySelectorAll('img')); // Resimleri diziye al
+            currentIndex = images.indexOf(img); // Tıklanan resmin index'ini al
+            showImage(currentIndex);
+            modal.style.display = 'flex';
+        }
+    });
+}
+
+// Belirli index'teki resmi gösterme fonksiyonu
+function showImage(index) {
+    modalImg.src = images[index].src;
+    updateButtons();
+}
+
+// Butonların aktiflik durumunu güncelle
+function updateButtons() {
+    prevBtn.classList.toggle('disabled', currentIndex === 0);
+    nextBtn.classList.toggle('disabled', currentIndex === images.length - 1);
+}
+
+// İleri (Sağ) Butonu
+nextBtn.addEventListener('click', () => {
+    if (currentIndex < images.length - 1) {
+        currentIndex++;
+        showImage(currentIndex);
+    }
+});
+
+// Geri (Sol) Butonu
+prevBtn.addEventListener('click', () => {
+    if (currentIndex > 0) {
+        currentIndex--;
+        showImage(currentIndex);
+    }
+});
+
+// Modal'ı kapatma fonksiyonu
+const closeModal = () => {
+    modal.style.display = 'none';
+};
+
+// Modal dışına veya kapatma butonuna tıklanınca kapat
+modal.addEventListener('click', closeModal);
+closeBtn.addEventListener('click', closeModal);
+
+// Modalın içine tıklanınca kapanmasını engelle
+modalImg.addEventListener('click', (e) => e.stopPropagation());
+prevBtn.addEventListener('click', (e) => e.stopPropagation());
+nextBtn.addEventListener('click', (e) => e.stopPropagation());
+
+
+        
+        
+        
+        
+        
+        
+        // Move modules
+        $('.featured-module').appendTo('.featured #featured-module');
+        $('.payments-module').appendTo('.header #payments-module');
+        $('.donator-module').appendTo('.don #donator-module');
+
+        // Initialize Swiper
+        function initSwiper() {
+            return new Swiper('.swiper-container.swiper-testimonial', {
+                slidesPerView: getSlidesPerView(),
+                spaceBetween: 30,
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next-test',
+                    prevEl: '.swiper-button-prev-test',
+                },
+            });
+        }
+
+        function getSlidesPerView() {
+            return window.innerWidth < 991 ? 1 : 3;
+        }
+
+        var swiper = initSwiper();
+
+        $(window).resize(function () {
+            swiper.params.slidesPerView = getSlidesPerView();
+            swiper.update();
+        });
+
+        // FAQ Accordion
+        $(".question").click(function() {
+            const active = $(".question.active");
+            if (active.length && active[0] !== this) {
+                active.removeClass("active");
+                active.next(".answercont").css("maxHeight", 0);
+            }
+            $(this).toggleClass("active");
+            const answer = $(this).next(".answercont");
+            answer.css("maxHeight", this.classList.contains("active") ? answer[0].scrollHeight + "px" : 0);
+        });
+    });
+    
+    
+    
+    
+    
+document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+        if ($(".package").length > 0) {
+            $(".package").each(function () {
+                var nameDiv = $(this).find(".name");
+                var escrowDiv = $(this).find(".Escrow");
+                var openSourceDiv = $(this).find(".openSource");
+
+                if (nameDiv.length > 0) {
+                    var text = nameDiv.text().trim();
+
+                    // Önce [ESCROW] veya [OPEN SOURCE] olup olmadığını kontrol et
+                    var isEscrow = text.includes("[ESCROW]");
+                    var isOpenSource = text.includes("[OPEN SOURCE]");
+
+                    if (isEscrow) {
+                        text = text.replace("[ESCROW]", "").trim();
+                        escrowDiv.css("display", "flex");
+                        openSourceDiv.css("display", "none");
+                    } else if (isOpenSource) {
+                        text = text.replace("[OPEN SOURCE]", "").trim();
+                        openSourceDiv.css("display", "flex");
+                        escrowDiv.css("display", "none");
+                    }
+
+                    // **Geriye kalan diğer köşeli parantezleri sil** (örneğin [A], [B] vb.)
+                    text = text.replace(/\[\w+\]/g, "").trim();
+
+                    nameDiv.text(text);
+                }
+            });
+        }
+    }, 500);
+});
+
+
+
+
+</script>
+        <script>
+// Funcția pentru a afișa loader-ul
+function showLoader() {
+    document.getElementById('waiting-overlay').style.display = 'flex';
+
+    // Ascunde automat loader-ul după 2 secunde dacă nu se întâmplă nimic
+    setTimeout(() => {
+        hideLoader();
+    }, 1000);
+}
+
+// Funcția pentru a ascunde loader-ul
+function hideLoader() {
+    document.getElementById('waiting-overlay').style.display = 'none';
+}
+
+// Afișează loader-ul la click pe link-uri sau elemente asociate navigării
+document.addEventListener('click', event => {
+    if (event.target.tagName === 'A' || event.target.closest('a')) {
+        showLoader();
+    }
+});
+
+// Ascunde loader-ul când pagina este complet încărcată
+window.addEventListener('load', hideLoader);
+
+
+
+
+
+
+
+
+
+
+
+// const boxes = document.querySelectorAll('.dd-anim')
+
+// window.addEventListener('scroll', checkBoxes)
+
+// checkBoxes()
+
+// function checkBoxes() {
+//     const triggerBottom = window.innerHeight / 5 * 4  
+
+//     boxes.forEach(box => {
+//         const boxTop = box.getBoundingClientRect().top
+
+//         if(boxTop < triggerBottom) {
+//             box.classList.add('show')
+//         } else {
+//             box.classList.remove('show')
+//         }
+//     })
+// }
+
+document.addEventListener("DOMContentLoaded", function () {
+    // Parantez içindeki metinleri silen fonksiyon
+    function removeBrackets(selector) {
+        document.querySelectorAll(selector).forEach(element => {
+            element.innerHTML = element.innerHTML.replace(/\[[^\]]*\]/g, '').trim();
+        });
+    }
+
+    // Sayfa başlığındaki parantezleri temizle
+    document.title = document.title.replace(/\[[^\]]*\]/g, '').trim();
+
+    // İşlem yapılacak tüm öğeleri temizle
+    removeBrackets(".vname");
+    removeBrackets(".pname");
+    removeBrackets(".ppname"); // ppname'i de ekledik
+        removeBrackets(".item-main > .name"); // ppname'i de ekledik
+    removeBrackets(".featured-package > .info > .text > .name");
+    removeBrackets(".ltitle");
+
+    let playBtn = document.querySelector(".play-btn");
+    if (playBtn) {
+        playBtn.addEventListener("click", function () {
+            let vdesc = document.querySelector(".vdesc");
+            if (!vdesc) return;
+
+            let match = vdesc.innerHTML.match(/https:\/\/youtu\.be\/[a-zA-Z0-9_-]+|https:\/\/www\.youtube\.com\/watch\?v=[a-zA-Z0-9_-]+/);
+            if (!match) return;
+
+            let videoUrl = match[0];
+            let videoId = videoUrl.includes("youtu.be") ? videoUrl.split("/").pop() : videoUrl.split("v=")[1]?.split("&")[0];
+            if (!videoId) return;
+
+            let iframe = `<iframe width="100%" height="100%" src="https://www.youtube.com/embed/${videoId}?autoplay=1" frameborder="0" allowfullscreen></iframe>`;
+            document.querySelector(".vleft").innerHTML = iframe;
+        });
+    }
+
+    let vdesc = document.querySelector(".vdesc");
+    let photosContainer = document.querySelector(".photos");
+
+    if (vdesc && photosContainer) {
+        let images = vdesc.querySelectorAll("img");
+
+        images.forEach(img => {
+            let newImg = img.cloneNode(true);
+            newImg.style.width = "160px";
+            newImg.style.height = "90px";
+            photosContainer.appendChild(newImg);
+            img.remove();
+        });
+    }
+});
+
+
+
+
+
+       function CopyButton() {
+            var copyText = "WELCOME";
+            navigator.clipboard.writeText(copyText)
+                .then(() => {
+                    alert("Copied to clipboard: " + copyText);
+                })
+                .catch(err => {
+                    console.error("Failed to copy text: ", err);
+                });
+        }
+        
+document.addEventListener("DOMContentLoaded", function () {
+    const container = document.querySelector(".packages-image");
+    if (!container) return; // Eğer .packages-image yoksa işlemi sonlandır
+
+    const defaultOrder = Array.from(container.children); // İlk sırayı kaydet
+
+    document.querySelectorAll(".cattegory-filter-item").forEach(item => {
+        item.addEventListener("click", function () {
+            let categoryId = this.id;
+            let categoryDiv = document.getElementById("category-" + categoryId);
+
+            if (!categoryDiv) return;
+
+            // Eğer tıklanan buton zaten en üstteyse, sıralamayı varsayılana döndür
+            if (container.firstElementChild === categoryDiv) {
+                container.innerHTML = ""; // Temizle
+                defaultOrder.forEach(div => container.appendChild(div)); // Eski sıralamayı geri yükle
+                return;
+            }
+
+            // Yeni sıralamayı oluştur
+            container.prepend(categoryDiv);
+            defaultOrder.forEach(div => {
+                if (div !== categoryDiv) container.appendChild(div);
+            });
+        });
+    });
+});
+
+function PreventEnter(event) {
+    if (event.key === "Enter") {
+        event.preventDefault(); // Enter basılınca varsayılan işlemi iptal et
+    }
+}
+
+
+        </script>
+
+<script src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/aos.js.Download"></script>
+<script>
+  AOS.init();
+</script>
+  <script>
+    jQuery(".card-container").eq(0).remove();
+</script>
+<script type="text/javascript" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/discord.js.Download"></script>
+<div id="waiting-overlay" style="display: none;">
+    <i class="fa fa-cog fa-spin fa-3x"></i>
+</div>
+
+<!--
+    Removal of the Tebex footer violates our Terms & Conditions.
+    Due to Tebex being the Merchant of Record, the footer is a contractual requirement by our payment processing partners such as VISA & Mastercard.
+    Any attempt to hide or make the inner text of the footer unreadable will result in an immediate lock of your store & available funds with no exceptions.
+    We perform random checks on all stores to ensure you are abiding by this requirement.
+    We’re happy for you to change the colors and max-width of the footer to suit your design requirements, which you can learn how to do so by reading the documentation available at https://docs.tebex.io/developers/templates/footer
+-->
+<tebex-footer><template shadowrootmode="open">
+        <div class="tebex-footer-wrapper tebex-footer-wrapper-dark">
+            <div class="tebex-footer-inner">
+                <div class="tebex-footer-image">
+                    <a href="https://www.tebex.io/" target="_blank">
+                        <svg width="61" height="29" viewBox="0 0 61 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.22379 7.36903C8.42455 5.55275 10.5991 5.02655 10.5991 5.02655C10.5991 5.02655 6.44895 4.02049 6.44895 0C6.44895 4.02049 2.29644 5.02655 2.29644 5.02655C2.29644 5.02655 4.47176 5.55275 5.67331 7.36903H0V14.3322L1.28979 12.1758H3.86857V24.1932L9.02693 29V14.2859C7.71147 13.7208 5.8217 12.2842 5.14472 11.1885C6.30056 11.5136 7.85104 11.9411 9.05821 12.1766H12.8963V7.36903H7.22379Z"></path>
+                            <g clip-path="url(#clip0_995_406)">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M35.9134 14.0983C36.5813 13.2542 37.62 12.7915 38.8665 12.7915H38.868C41.2702 12.7915 42.9475 14.4698 42.9475 16.8028C42.9475 19.1358 41.2194 20.8283 38.8357 20.8283C37.5616 20.8283 36.5474 20.3884 35.8888 19.5529L35.8457 20.6418H34.0253V9.87207H35.9134V14.0983ZM38.7342 19.3536C40.1961 19.3536 41.2163 18.3259 41.2163 16.8555C41.2163 15.3509 40.3084 14.3417 38.828 14.3417C37.3477 14.3417 36.3135 15.3381 36.3135 16.8555C36.3135 18.3728 37.2722 19.3536 38.7342 19.3536ZM22.7747 19.1045C22.3069 19.4347 21.9345 19.5628 21.4436 19.5628C20.7204 19.5628 20.3049 19.1557 20.3049 18.444V14.4271H23.3395V12.8812H20.3049V10.8742H18.4167V12.8798H17.1041L16.6763 14.4257H18.4167V18.4583C18.4167 20.2162 19.4277 21.1841 21.2651 21.1841C22.1038 21.1841 22.8517 20.945 23.5488 20.4525L23.5996 20.4169L22.8486 19.0518L22.7747 19.1031V19.1045ZM28.2885 12.7303C25.874 12.7303 24.1228 14.4242 24.1228 16.7572C24.1228 19.2127 25.7894 20.7984 28.367 20.7984C29.8396 20.7984 30.9399 20.3827 31.8263 19.4902L31.8725 19.4447L30.8707 18.3273L30.8107 18.3814C30.1197 19.0063 29.4057 19.2853 28.4916 19.2853C27.0574 19.2853 26.1756 18.5579 26.0017 17.2327H32.2049V17.1615C32.2049 17.0903 32.2079 17.0234 32.2125 16.9565C32.2172 16.8868 32.2202 16.817 32.2202 16.743C32.2202 14.3061 30.6768 12.7303 28.2885 12.7303ZM26.0402 16.0882C26.2803 14.9794 27.1482 14.2677 28.2731 14.2677C29.398 14.2677 30.1582 14.9295 30.3244 16.0882H26.0402ZM48.0719 12.7303C45.6575 12.7303 43.9062 14.4242 43.9062 16.7572C43.9062 19.2127 45.5728 20.7984 48.1504 20.7984C49.6231 20.7984 50.7234 20.3827 51.6097 19.4902L51.6559 19.4447L50.6541 18.3273L50.5941 18.3814C49.9032 19.0063 49.1891 19.2853 48.275 19.2853C46.8408 19.2853 45.9591 18.5579 45.7852 17.2327H51.9883V17.1615C51.9883 17.0903 51.9914 17.0234 51.996 16.9565C52.0006 16.8868 52.0037 16.817 52.0037 16.743C52.0037 14.3061 50.4602 12.7303 48.0719 12.7303ZM48.0565 14.2662C49.1984 14.2662 49.9416 14.9281 50.1078 16.0868H45.8237C46.0637 14.9779 46.9316 14.2662 48.0565 14.2662ZM60.2258 12.8798L57.2973 16.5708L60.5566 20.6418H58.313L56.2078 17.8633L54.1488 20.6418H52.016L55.1645 16.6733L52.1576 12.8798H54.4012L56.254 15.4078L58.0914 12.8798H60.2258Z"></path>
+                            </g>
+                            <defs>
+                                <clippath id="clip0_995_406">
+                                    <rect width="43.8803" height="11.3121" fill="white" transform="translate(16.6763 9.87207)"></rect>
+                                </clippath>
+                            </defs>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="tebex-footer-text">
+                    This website and its checkout process is owned &amp; operated by Tebex Limited, who handle product fulfilment, billing support and refunds.
+                </div>
+
+                <div class="tebex-footer-links">
+                    <a href="https://debux.tebex.io/terms/impressum">Impressum</a>
+                    <a href="https://debux.tebex.io/terms/checkout">Terms &amp; Conditions</a>
+                    <a href="https://debux.tebex.io/terms/privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <style>
+            :host {
+                all: unset !important;
+                zoom: 1 !important;
+                width: 100% !important;
+                min-height: 35px !important;
+                box-sizing: border-box !important;
+                z-index: 9999999999 !important;
+            }
+
+            :host([absolute]) {
+                position: absolute !important;
+                bottom: 0 !important;
+            }
+
+            * {
+                box-sizing: border-box !important;
+            }
+
+            .tebex-footer-wrapper {
+                all: unset !important;
+                display: flex !important;
+                width: 100% !important;
+                min-height: 35px !important;
+                padding: 2px 32px !important;
+                font-size: 11px !important;
+                font-weight: 400 !important;
+                font-family: Arial, sans-serif !important;
+                box-sizing: border-box !important;
+                --text: var(--tebex-legal-footer-text-color, #6a6a6a) !important;
+                --bg: var(--tebex-legal-footer-background-color, #fff) !important;
+                color: var(--text) !important; /* fallback */
+                color: rgb(from var(--text) r g b / 1) !important;
+                background-color: var(--bg) !important; /* fallback */
+                background-color: rgb(from var(--bg) r g b / 1) !important;
+                border-top: 1px solid var(--tebex-legal-footer-border-color, #efefef) !important;
+            }
+
+            .tebex-footer-wrapper-dark {
+                --text: var(--tebex-legal-footer-text-color, #b2b2b2) !important;
+                --bg: var(--tebex-legal-footer-background-color, #2e2e2e) !important;
+                border-color: var(--tebex-legal-footer-border-color, #404040) !important;
+            }
+
+            .tebex-footer-inner {
+                width: 100% !important;
+                height: 100% !important;
+                max-width: var(--tebex-legal-footer-max-width, 100%) !important; /* fallback */
+                max-width: max(var(--tebex-legal-footer-max-width, 100%), 320px) !important;
+                margin: 0 auto !important;
+                display: flex !important;
+                flex-wrap: wrap !important;
+                align-items: center !important;
+                container-type: inline-size !important;
+            }
+
+            .tebex-footer-image {
+                padding-right: 32px !important;
+
+                svg path {
+                    fill: var(--tebex-legal-footer-logo-color, #9C9FA9) !important; 
+                }
+            }
+
+            .tebex-footer-text {
+                flex-grow: 1 !important;
+                padding-right: 32px !important;
+                color: inherit !important;
+                margin-top: 2px !important;
+            }
+
+            .tebex-footer-links {
+                margin-top: 2px !important;
+            }
+
+            .tebex-footer-links a {
+                color: inherit !important;
+                text-decoration: underline !important;
+            }
+
+            .tebex-footer-links > a:not(:last-child) {
+                margin-right: 12px !important;
+            }
+
+            @media screen and (max-width: 900px) {
+                .tebex-footer-wrapper {
+                    min-height: 70px !important;
+                    padding: 8px 16px !important;
+                    flex-wrap: wrap !important;
+                }
+
+                .tebex-footer-image {
+                    display: none !important;
+                }
+
+                .tebex-footer-links {
+                    margin-top: 4px !important;
+                    min-width: unset !important;
+                }
+            }
+
+            @container (max-width: 900px) {
+                .tebex-footer-image {
+                    display: none !important;
+                }
+            }
+
+            @media screen and (max-width: 600px) {
+                .tebex-footer-wrapper{
+                    min-height: 80px !important;
+                    padding: 4px 16px !important;
+                }
+            }
+        </style>
+    </template>
+    
+</tebex-footer>
+
+<script type="text/javascript">
+    (() => {
+
+        const notAllowed = () => {
+            const err = 'Removal of the Tebex footer violates our Terms & Conditions. Please refer to the documentation at https://docs.tebex.io/developers/templates/footer';
+            console.warn(err);
+        };
+
+        // Used to access DOM methods that are gated externally
+        const SHADOW_ROOT = Symbol();
+        const ATTACH_SHADOW = Symbol();
+        const QUERY_SELECTOR = Symbol();
+        const SET_ATTRIBUTE = Symbol();
+        const REMOVE_ATTRIBUTE = Symbol();
+        const GATE_ON = Symbol();
+
+        class TebexFooter extends HTMLElement {
+            constructor() {
+                super();
+
+                this[SHADOW_ROOT] = this.shadowRoot;
+                this[ATTACH_SHADOW] = this.attachShadow;
+                this[QUERY_SELECTOR] = this.querySelector;
+                this[SET_ATTRIBUTE] = this.setAttribute;
+                this[REMOVE_ATTRIBUTE] = this.removeAttribute;
+                this[GATE_ON] = true;
+
+                // Prevent shadow DOM access
+                this.attachShadow = notAllowed;
+                Object.defineProperty(this, 'shadowRoot', {
+                    get: () => null,
+                    set: notAllowed
+                });
+
+                // Polyfill for declarative shadow DOM
+                if (!this[SHADOW_ROOT]) {
+                    const template = this[QUERY_SELECTOR]('template[shadowrootmode]');
+                    const mode = template.getAttribute('shadowrootmode');
+                    const shadowRoot = this[ATTACH_SHADOW]({ mode });
+                    shadowRoot.appendChild(template.content);
+                    this[SHADOW_ROOT] = shadowRoot;
+                    template.remove();
+                }
+
+                // Warn against edits to internal shadow DOM content
+                const observer = new MutationObserver((mutationList, observer) => {
+                    if (this[GATE_ON])
+                        notAllowed();
+                    this[GATE_ON] = true;
+                });
+                const observerConfig = {
+                    attributes: true,
+                    childList: true,
+                    characterData: true,
+                    subtree: true
+                };
+                observer.observe(this[SHADOW_ROOT], observerConfig);
+
+                this.#reposition();
+
+                document.addEventListener('DOMContentLoaded', () => {
+                    this.#reposition();
+                });
+
+                function debounce(func) {
+                    var timer;
+                    return function (event) {
+                        if (timer) clearTimeout(timer);
+                        timer = setTimeout(func, 100, event);
+                    };
+                }
+
+                addEventListener('resize', debounce(() => {
+                    this.#reposition();
+                }));
+
+                addEventListener('scroll', debounce(() => {
+                    this.#reposition();
+                }));
+            }
+
+            disconnectedCallback() {
+                notAllowed();
+            }
+
+            #reposition() {
+                this[GATE_ON] = false;
+                if (document.body.clientHeight < (window.innerHeight - this.clientHeight))
+                    this[SET_ATTRIBUTE]('absolute', '');
+                else
+                    this[REMOVE_ATTRIBUTE]('absolute');
+            }
+        }
+
+        customElements.define('tebex-footer', TebexFooter);
+    })();
+</script>
+
+<script type="text/javascript">
+    window.nSureAsyncInit = function(deviceId) {
+        window.nSureSDK.init({
+            appId: 'Z620Q2525RT9DWKA',
+            storeInfo: {
+                id: '1045337',
+                type: 'storeFront'
+            }
+        });
+
+        document.cookie = "deviceId="+deviceId+"; path=/";
+
+            }
+</script>
+<script type="text/javascript" src="file:///C:/Users/Brotex/Downloads/DebuX%20_%20OPEN%20SOURCE_files/sdk.js.Download">
+</script>
+
+ <script src="./DebuX _ OPEN SOURCE_files/sdk-core-v1.1.81.js.Download"></script></body></html>
